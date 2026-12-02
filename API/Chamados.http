@@ -1,0 +1,21 @@
+@baseUrl = http://localhost:5000
+
+### LISTAR TODOS
+GET {{baseUrl}}/api/chamado
+
+### LISTAR NÃO RESOLVIDOS
+GET {{baseUrl}}/api/chamado/naoresolvidos
+
+### LISTAR RESOLVIDOS
+GET {{baseUrl}}/api/chamado/resolvidos
+
+### ALTERAR STATUS (Aberto -> Em atendimento -> Resolvido)
+PATCH {{baseUrl}}/api/chamado/alterar/1
+
+### CRIAR NOVO CHAMADO
+POST {{baseUrl}}/api/chamado
+Content-Type: application/json
+
+{
+  "descricao": "Formatar computador da recepção"
+}
